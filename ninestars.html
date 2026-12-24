@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        
+        @media(min-width: 768px){
+            .bannerHeading{
+                font-size: 55px !important;
+                padding: 1rem;
+                font-weight: 600;
+                line-height: 1.1 !important;
+            }
+            .bannerPara{
+                font-size: 20px !important;
+                padding: 0 1rem;
+            }
+            .btn{
+                padding: 0 1rem;
+            }
+            /* about section start */
+            .aboutHeading{
+                font-size: 26px !important;
+            }
+            .aboutContent{
+                font-size: 17px !important;
+            }
+            .icon{
+                padding: 2rem;
+            }
+            /* about section end */
+        } 
+        @media (min-width: 1024px){
+            .aboutContent{
+                font-size: 18px !important;
+            }
+            .aboutSection p{
+                font-size: 17px !important;
+            }
+        }  
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="d-flex justify-content-between align-items-center position-fixed mb-5 bg-white top-0  start-0 end-0 px-5">
+            <p>Ninestars</p>
+            <nav>
+                <ul class="list-unstyled d-flex gap-3">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Portfolio</li>
+                    <li>Team</li>
+                    <li>Dropdown</li>
+                    <li>Contact</li>
+                </ul>
+            </nav>
+            </div>
+        </div>
+        <div class="row border-bottom mt-5" style="background-color:#fffaf8">
+            <div class="mt-5 col-sm-12 col-md-12 col-lg-6">
+                <h2 class="bannerHeading  "style="Color:#7a6960; letter-spacing:-1px; line-height:1.3; font-size:30px; col-md-font-size:40px; " >Bettter digital experience with Ninestars</h2>
+                <p class="bannerPara mt-1" style=" Color:#212529b3; letter-spacing: .5px; font-size: 18px;">We are team of talented designers making websites with Bootstrap</p>
+                <div class="btn d-flex gap-4 align-items-baseline mt-4">
+                    <p class="border rounded-pill text-light px-4 py-2" style="background-color:#eb5d1e; font-size: 14px;">Get Started</p>
+                    <div class="d-flex justify-content-center align-items-baseline gap-2 ">
+                        <i class="fa-solid fa-play border rounded-circle d-flex justify-content-center align-items-center" style="width: 2rem; height: 2rem; color: #eb5d1e;  border-color: #eb5d1e;"></i>
+                        <p class="text-dark" style="font-size: 14px;">Watch video</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-5 col-sm-12 col-md-12 col-lg-6">
+                <img src="./images/image1.svg" class="w-100" alt="image"/>
+            </div>
+        </div>
+        <div class="row">
+            <div class="mt-5 col-sm-12 col-md-12 col-lg-6">
+                <img src="./images/image2.svg" class="w-100" alt="image"/>
+            </div>
+            <div class="mt-5 col-sm-12 col-md-12 col-lg-6">
+                <h1 class="aboutHeading fs-1 fw-bold" style="color:#7a6960;">Voluptatem dignissimos provident quasi corporis voluptates sit assumenda.</h2>
+                <i class="aboutContent" style="color: #212529;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</i>
+                <div class="d-flex gap-4 mt-5 justify-content-space-between">
+                    <i class="icon fa-solid fa-sitemap rounded px-4 text-light py-2 d-flex justify-content-center align-items-center" style="background-color:#eb5d1e;"></i>
+                    <div class="aboutSection">
+                        <h4 class="fs-5" style="color: #7a6960;">Ullamco laboris nisi ut aliquip consequat</h4>
+                        <p class="fs-6">Magni facilis facilis repellendus cum excepturi quaerat praesentium libre trade</p>
+                    </div>
+                </div>
+                <div class="d-flex gap-4 mt-5 justify-content-space-between">
+                    <i class="fa-solid fa-up-down-left-right px-4 text-light rounded py-2 d-flex justify-content-center align-items-center" style="background-color:#eb5d1e;"></i>
+                    <div class="aboutSection">
+                        <h4 class="fs-5" style="color: #7a6960;">Magnam soluta odio exercitationem reprehenderi</h4>
+                        <p class="fs-6">Quo totam dolorum at pariatur aut distinctio dolorum laudantium illo direna pasata redi</p>
+                    </div>
+                </div>
+                <p class="aboutLast mt-5" style="font-size: 17px;">Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>
+            </div>
+        </div>
+        <!-- <div class="row mt-4" style="background-color:#fffaf8">
+            <div>
+                <h2 class="mt-5 d-flex justify-content-center align-items-center" style="font-size: 35px; color: #7a6960; font-weight: 700;">Services</h2>
+                <p class="mt-4 fs-6 p-1 text-center">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div>
+            <div class="row d-flex gap-4 ">
+                <div class="col-sm-12 col-md-6 col-lg-4 border  " style="background-color: white;">
+                    <i class="fa-solid fa-heart-pulse fs-1" style="color: #eb5d1e;"></i>
+                    <h4 class="mt-3" style="color: #7a6960;">Lorem ipsum</h4>
+                    <p class="mt-3" style="color: #212529;">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-4 border" style="background-color: white;">
+                    <i class="fa-solid fa-heart-pulse fs-1" style="color: #eb5d1e;"></i>
+                    <h4 class="mt-3" style="color: #7a6960;">Sed ut perspici</h4>
+                    <p class="mt-3" style="color: #212529;">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore</p>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-4 border " style="background-color: white;">
+                    <i class="fa-solid fa-calendar-days fs-1 " style="color: #eb5d1e;"></i>
+                    <h4 class="mt-3" style="color: #7a6960;">Magni Dolores</h4>
+                    <p class="mt-3" style="color: #212529;">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia</p>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-4 border  " style="background-color: white;">
+                    <i class="fa-solid fa-tower-broadcast fs-1" style="color: #eb5d1e;"></i>
+                    <h4 class="mt-3" style="color: #7a6960;">Nemo Enim</h4>
+                    <p class="mt-3" style="color: #212529;">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis</p>
+                </div>
+            </div>
+        </div> -->
+        <div class="row g-2">
+            <div class="col-sm-12 col-md-6 col-lg-3 ">
+                <div class="border">
+                    <i class="fa-solid fa-heart-pulse fs-1" style="color: #eb5d1e;"></i>
+                    <h4 class="mt-3" style="color: #7a6960;">Lorem ipsum</h4>
+                    <p class="mt-3" style="color: #212529;">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-3 ">
+                <div class="border">
+                    <i class="fa-solid fa-heart-pulse fs-1" style="color: #eb5d1e;"></i>
+                    <h4 class="mt-3" style="color: #7a6960;">Lorem ipsum</h4>
+                    <p class="mt-3" style="color: #212529;">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-3 ">
+                <div class="border">
+                    <i class="fa-solid fa-heart-pulse fs-1" style="color: #eb5d1e;"></i>
+                    <h4 class="mt-3" style="color: #7a6960;">Lorem ipsum</h4>
+                    <p class="mt-3" style="color: #212529;">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                </div>
+            </div>
+           <div class="col-sm-12 col-md-6 col-lg-3 ">
+                <div class="border">
+                    <i class="fa-solid fa-heart-pulse fs-1" style="color: #eb5d1e;"></i>
+                    <h4 class="mt-3" style="color: #7a6960;">Lorem ipsum</h4>
+                    <p class="mt-3" style="color: #212529;">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
